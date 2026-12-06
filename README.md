@@ -12,6 +12,15 @@ conditions on rented GPUs, and the per-task outcome of every local run we report
 data page and place them under `data/competition/` (the scripts' default paths). Results' raw traces are not included
 because they embed the tasks' problem statements.
 
+## Final result
+
+The competition ended on 2 December 2026. Our two final submissions (agent-v36 and agent-v46, both variants of the
+public Budget-Fit agent) scored **0.15 and 0.12 on the private leaderboard**; the better one counts, about rank 2,011
+of 7,142 (on the public leaderboard we were 12th with 0.24). Our versions averaged 0.13–0.16 on the private tasks,
+so the differences between them were noise. All submissions with public and private scores:
+[outcomes/leaderboard_submissions.csv](outcomes/leaderboard_submissions.csv). What we learned from the competition and
+from our own process: [docs/conclusions.md](docs/conclusions.md).
+
 ## Layout
 
 | Path | What it is |
@@ -23,7 +32,7 @@ because they embed the tasks' problem statements.
 | `experiments/` | Task lists: `eval113.txt` (the 113 local tasks), `unseen100.txt` / `unseen100_ids.txt` (99 tasks from 99 repositories, built by `scripts/unseen_data.py`) |
 | `results/_analysis/` | The scripts behind the paper's numbers and figures (grouped by topic; `paper/` holds the leaderboard and baseline analyses) |
 | `paper/` | The paper, its outline and figures (`paper/figures/make_figures.py`) |
-| `docs/` | Architecture of the agent and notes on the LoRA adapters |
+| `docs/` | Architecture of the agent, notes on the LoRA adapters, and [conclusions](docs/conclusions.md) after the final standings |
 
 ## Evaluation tools
 
